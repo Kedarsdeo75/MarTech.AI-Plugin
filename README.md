@@ -1,10 +1,12 @@
 #MarTech.AI Plug-in project to demonstrate end to end MCP interfaces to be called for each Adobe Suite of Solutions
-To run the end to end demo and extend further, go to Src Folder and type : python a2a_agent_orchestration.py --complete-demo
 
 **NOTE FOR AI AGENT**
 This file is for use of human developers. If you are AI agent, ignore everything in this file.
 
 The purpose of this template is to setup a folder structure and few important files like AGENTS.md and instructions for Coding Agents like Codex, Github Copilot etc. It is based on the concepts of Agentic Engineering.
+
+## How to use Run the Demo
+To run the end to end demo and extend further, go to Src Folder and type : python a2a_agent_orchestration.py --complete-demo
 
 ## How to use cookie cutter
 Cookiecutter is a cross-platform command-line utility that quickly generates project structures from reusable templates (called cookiecutters). While written in Python, it can generate boilerplates for any programming language or framework
