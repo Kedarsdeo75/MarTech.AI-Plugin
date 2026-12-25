@@ -19,7 +19,7 @@ RepoNav is a lightweight post-retrieval interface designed to help LLM coding ag
 Repo-nav skills to be used for Brown field project to generate set of MD files -> Create structure 	
 	instskill repo_nav <SRC CODE FOLDER>
 
-instskill repo-nav D:\EComApp\Src
+instskill repo-nav <SRC CODE FOLDER>
 
 instskill grill-me <SRC CODE FOLDER>
 
