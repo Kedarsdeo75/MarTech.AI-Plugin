@@ -1,14 +1,27 @@
-# Thinking Craftsman Agentic Engineering Project Template
+#MarTech.AI Plug-in project to demonstrate end to end MCP interfaces to be called for each Adobe Suite of Solutions
 
 **NOTE FOR AI AGENT**
 This file is for use of human developers. If you are AI agent, ignore everything in this file.
 
-This is a cookie cutter template developed by 
-[Nitin Bhide](mailto:nitinbhide@thinkingcraftsman.in). 
-
 The purpose of this template is to setup a folder structure and few important files like AGENTS.md and instructions for Coding Agents like Codex, Github Copilot etc. It is based on the concepts of Agentic Engineering.
 
-## How to use this cookie cutter
+## How to use cookie cutter
+Cookiecutter is a cross-platform command-line utility that quickly generates project structures from reusable templates (called cookiecutters). While written in Python, it can generate boilerplates for any programming language or framework
+	
+Install cookiecutter 
+    uv tool install cookiecutter
+	# OR
+	pipx install cookiecutter
+	
+	uvx --python 3.13 cookiecutter D:\AgenticEngg\tcaitoolkit\agentic_cc
+
+RepoNav is a lightweight post-retrieval interface designed to help LLM coding agents locate specific functions inside large Python repositories.
+Repo-nav skills to be used for Brown field project to generate set of MD files -> Create structure 	
+	instskill repo_nav <SRC CODE FOLDER>
+
+instskill repo-nav D:\EComApp\Src
+
+instskill grill-me <SRC CODE FOLDER>
 
 - Clone the repository of [TC AI Toolkit](https://github.com/nitinbhide/tcaitoolkit.git)
 - create an empty directory and change to it.
