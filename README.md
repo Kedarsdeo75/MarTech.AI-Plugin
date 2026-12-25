@@ -13,7 +13,7 @@ Install cookiecutter
 	# OR
 	pipx install cookiecutter
 	
-	uvx --python 3.13 cookiecutter D:\AgenticEngg\tcaitoolkit\agentic_cc
+	uvx --python 3.13 cookiecutter PATH\tcaitoolkit\agentic_cc
 
 RepoNav is a lightweight post-retrieval interface designed to help LLM coding agents locate specific functions inside large Python repositories.
 Repo-nav skills to be used for Brown field project to generate set of MD files -> Create structure 	
