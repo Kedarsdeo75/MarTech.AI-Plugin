@@ -29,5 +29,4 @@ instskill grill-me <SRC CODE FOLDER>
     ```cookiecutter <path of agentic_cc folder in the cloned tcaitoolkit>```
 - Install the Thinking Craftsman Agent SKILLS. Run the install.bat or 'install.sh' from the `agentskills` folder of the TC AI Toolkit
 
-**REPLACE THE CONTENTS OF THIS FILE WITH YOUR OWN README TEXT**
 
