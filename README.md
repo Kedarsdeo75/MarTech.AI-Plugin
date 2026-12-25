@@ -1,4 +1,5 @@
 #MarTech.AI Plug-in project to demonstrate end to end MCP interfaces to be called for each Adobe Suite of Solutions
+To run the end to end demo and extend further, go to Src Folder and type : python a2a_agent_orchestration.py --complete-demo
 
 **NOTE FOR AI AGENT**
 This file is for use of human developers. If you are AI agent, ignore everything in this file.
